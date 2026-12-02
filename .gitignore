@@ -1,0 +1,65 @@
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+/.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js
+/.next/
+/out/
+/build/
+
+# Production
+/dist
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Hosting
+.vercel
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+/coverage/
+
+# Cache
+.turbo/
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local assets and generated processing files
+/public/generated/
+/public/processed/

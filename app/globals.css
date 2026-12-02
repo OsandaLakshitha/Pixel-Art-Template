@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; overscroll-behavior: none; }
+
+/* caption: drifts in after the portrait has assembled */
+.caption { opacity: 0; letter-spacing: 0.28em; filter: blur(6px); animation: captionIn 3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.caption-1 { animation-delay: 4.6s; }
+.caption-2 { animation-delay: 5.6s; }
+@keyframes captionIn { to { opacity: 1; letter-spacing: 0.06em; filter: blur(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .caption { animation: none; opacity: 1; letter-spacing: 0.06em; filter: none; }
+}
